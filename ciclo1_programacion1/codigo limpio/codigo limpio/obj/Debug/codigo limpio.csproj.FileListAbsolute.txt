@@ -1,0 +1,7 @@
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\bin\Debug\codigo limpio.exe.config
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\bin\Debug\codigo limpio.exe
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\bin\Debug\codigo limpio.pdb
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\obj\Debug\codigo limpio.csproj.AssemblyReference.cache
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\obj\Debug\codigo limpio.csproj.CoreCompileInputs.cache
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\obj\Debug\codigo limpio.exe
+C:\Users\blade\OneDrive\Desktop\ciclo1_programacion1\codigo limpio\codigo limpio\obj\Debug\codigo limpio.pdb
